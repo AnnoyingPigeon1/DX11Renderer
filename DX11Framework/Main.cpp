@@ -16,12 +16,10 @@ int WINAPI wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE hPrevInstance, 
 		return -1;
 	}
 
+	Debug::ResetLogs();
+
 	// Main message loop
 	MSG msg = { 0 };
-
-	Debug::ResetLogs();
-	Debug::Log("Heyyyyyy");
-
 	while (WM_QUIT != msg.message)
 	{
 		if (PeekMessage(&msg, NULL, 0, 0, PM_REMOVE))
