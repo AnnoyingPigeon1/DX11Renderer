@@ -1,0 +1,14 @@
+{
+  "SceneObjects": 
+  [
+    {
+      "Mesh":
+      {
+        "Path" : "Models/Submarine/LowPolySubmarine.obj",
+        "Shader" : "SimpleShaders.hlsl",
+        "DiffuseTexture" : "Textures\\Submarine_COLOR.dds",
+        "SpecularTexture" : "Textures\\Submarine_Specular.dds"
+      }
+    }
+  ]
+}
