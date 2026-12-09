@@ -1,3 +1,6 @@
-Starting point for GDEV50038 assignment 
-
-Renders a single rotating square using DirectX 11 
+Simple 3D renderer built using DirectX11. 
+Controls:
+F1/F2 - Change draw-mode.
+1-2 - Change Camera
+WASD - Move Camera.
+Arrows - Rotate Camera.
